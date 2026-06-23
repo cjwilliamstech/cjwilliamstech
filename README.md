@@ -86,6 +86,8 @@ Planned projects:
 
 </div>
 
+---
+
 **Identity Platforms:** Microsoft Entra ID · Active Directory · BeyondTrust Password Safe
 
 **Microsoft Graph:** User lifecycle · Group management · Conditional Access · PIM · Identity reporting
