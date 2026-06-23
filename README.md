@@ -1,35 +1,127 @@
--<h1>C.J. Williams</h1> 
+# CJ. Williams
+### Identity & Access Management Engineer | AI-Assisted IAM Automation | Zero Trust Architect
 
-'Technology Journeyman(Cloud Security/Python/System Engineer/Linux)'
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-cjwilliamstech-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/cjwilliamstech)
+[![Website](https://img.shields.io/badge/Website-cjwilliamstech.com-0a0e17?style=flat&logo=google-chrome&logoColor=white)](http://cjwilliamstech.com)
+[![Email](https://img.shields.io/badge/Email-cw@cjwilliamstech.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:cw@cjwilliamstech.com)
+[![Location](https://img.shields.io/badge/Location-Honolulu%2C%20Hawaii-00c2ff?style=flat&logo=google-maps&logoColor=white)]()
 
-I'm a well rounded technolgist with a large depth of skills. I love to learn new things.
+</div>
 
-contact me: cw@cjwilliamstech.com
-  
-
-<!---
-cjwilliamstech/cjwilliamstech is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
 ---
-### Languages and Tools
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" />
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-<img align="left" alt="django" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" />
-<img align="left" alt="apple" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg" />
-<img align="left" alt="react" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
-<img align="left" alt="mysql" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
-<img align="left" alt="amazon" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" />
-<img align="left" alt="ubuntu" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" />
-<img align="left" alt="jupyter" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg" />
-<img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-<img align="left" alt="Azure" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" />
-<img align="left" alt="Azure" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg"/>
-<img align="left" alt="Azure" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
-          
-          
+
+## About Me
+
+I'm an Identity and Access Management professional with hands-on experience managing enterprise-scale identity infrastructure in a critical infrastructure environment. My work centers on **Privileged Access Management**, **hybrid identity architecture**, and increasingly, **AI-assisted IAM automation** — using Microsoft Graph, PowerShell, and Azure OpenAI to build smarter, faster identity workflows.
+
+I believe the future of IAM isn't just about managing access — it's about automating governance, detecting anomalies intelligently, and enforcing least-privilege principles at scale without slowing the business down.
+
+This GitHub is where I build and share that work publicly.
+
+---
+
+## Core Focus Areas
+
+```
+Identity & Access Management    ████████████████████  Enterprise-scale
+Privileged Access Management    ████████████████████  BeyondTrust Certified
+Microsoft Entra ID / Azure AD   ███████████████████░  Deep hands-on
+PowerShell + Graph Automation   ████████████████░░░░  Active development
+AI-Assisted IAM Workflows       ████████████░░░░░░░░  Building now
+```
+
+---
+
+## Certifications
+
+| Certification | Issuer | Status |
+|---|---|---|
+| 🏆 BeyondTrust Password Safe Administrator | BeyondTrust | ✅ Active |
+| 🏆 SC-900: Security, Compliance & Identity Fundamentals | Microsoft | ✅ Earned Apr 2024 |
+| 📚 SC-300: Microsoft Identity & Access Administrator | Microsoft | 🔄 In Progress |
+| 📋 AZ-500: Azure Security Engineer Associate | Microsoft | 🎯 Planned Q4 2026 |
+| 📋 Okta Certified Professional | Okta | 🎯 Planned Q3 2026 |
+
+---
+
+## What I'm Building
+
+### 🔐 Entra ID IAM Automation Library
+> Production-ready PowerShell scripts for automating identity lifecycle operations using the Microsoft Graph SDK. Built for IAM engineers and consultants who need reliable, auditable, least-privilege automation.
+
+**Scripts available:**
+- `New-EntraUser.ps1` — Provision users with group assignments, forced password reset, and full audit logging
+- `Remove-EntraUser.ps1` — Six-step structured offboarding: revoke sessions → disable → randomize password → remove groups → clear manager → optional deletion
+
+**Coming next:**
+- `Get-StaleAccounts.ps1` — Inactive account detection and reporting
+- `Get-UserAccessReport.ps1` — Full group and role membership export per user
+- `Set-ConditionalAccessReport.ps1` — Export all CA policies to CSV for audits
+
+---
+
+### 🤖 AI-Assisted IAM Workflows *(In Development)*
+> Integrating Azure OpenAI with Microsoft Graph to build intelligent identity automation — moving beyond scheduled scripts toward context-aware, anomaly-detecting IAM pipelines.
+
+Planned projects:
+- **AI Access Review Summarizer** — Pull group membership data via Graph, pass to Azure OpenAI, generate plain-English executive summary for non-technical stakeholders
+- **Stale Access Anomaly Detector** — Flag unusual access patterns using AI scoring against baseline identity behavior
+- **Natural Language IAM Query Tool** — Ask questions about your Entra ID tenant in plain English, get structured answers
+
+---
+
+## Tech Stack
+
+<div align="left">
+
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Microsoft_Azure-0089D6?style=flat&logo=microsoft-azure&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Azure OpenAI](https://img.shields.io/badge/Azure_OpenAI-412991?style=flat&logo=openai&logoColor=white)
+
+</div>
+
+**Identity Platforms:** Microsoft Entra ID · Active Directory · BeyondTrust Password Safe
+
+**Microsoft Graph:** User lifecycle · Group management · Conditional Access · PIM · Identity reporting
+
+**Protocols:** OAuth 2.0 · SAML · OIDC · RBAC · MFA · SSO · Conditional Access
+
+**Automation:** Microsoft Graph PowerShell SDK · Azure CLI · PowerShell scripting · Python
+
+---
+
+## Professional Focus
+
+I work at the intersection of three areas that are increasingly converging in enterprise security:
+
+**1. Identity Governance** — Making sure the right people have the right access, and nothing more. Lifecycle management, access reviews, privilege reduction.
+
+**2. Privileged Access Management** — Protecting the accounts that can do the most damage. Credential vaulting, session governance, just-in-time access.
+
+**3. AI-Assisted Automation** — Using Microsoft Graph + Azure OpenAI to build workflows that don't just execute tasks, but reason about identity data and surface insights human administrators would miss.
+
+---
+
+## Open To
+
+- **IAM consulting engagements** — implementations, assessments, architecture reviews
+- **Contract and fractional IAM work** — remote, part-time or project-based
+- **Collaboration** on open-source IAM tooling and automation projects
+
+---
+
+<div align="center">
+
+*Building toward a future where identity security is intelligent, automated, and accessible.*
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=cjwilliamstech&show_icons=true&theme=dark&hide_border=true&bg_color=0a0e17&title_color=00c2ff&icon_color=00e5b0&text_color=e2e8f0)](https://github.com/cjwilliamstech)
+
+</div>
           
           
           
