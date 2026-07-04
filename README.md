@@ -110,6 +110,28 @@ I work at the intersection of three areas that are increasingly converging in en
 
 ---
 
+## 🐧 Linux & Open Source
+
+**Daily driver:** Pop!_OS | **Dev server:** Ubuntu 22.04 LTS
+
+Actively running and maintaining open source security infrastructure 
+in my home lab:
+
+- **OPNsense** — Enterprise-grade firewall and routing on a dedicated 
+  VP2410 4-port Intel Celeron J4125 appliance. Handles network 
+  segmentation, VPN, and perimeter security for the lab environment
+- **Wazuh** — SIEM and XDR platform for security monitoring, threat 
+  detection, and identity-related event correlation
+- **Pi-hole** — Network-level DNS filtering and traffic visibility 
+  across the lab environment
+
+Building toward integrating open source IAM tooling alongside my 
+Microsoft identity stack — including **Keycloak**, **OpenLDAP**, and 
+**HashiCorp Vault** — to develop platform-agnostic identity and 
+secrets management skills.
+
+---
+
 ## Open To
 
 - **IAM consulting engagements** — implementations, assessments, architecture reviews
