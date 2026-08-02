@@ -47,17 +47,34 @@ AI-Assisted IAM Workflows       ████████████░░░░
 ## What I'm Building
 
 ### 🔐 Entra ID IAM Automation Library
-> Production-ready PowerShell scripts for automating identity lifecycle operations using the Microsoft Graph SDK. Built for IAM engineers and consultants who need reliable, auditable, least-privilege automation.
+
+Production-ready PowerShell scripts for automating identity lifecycle 
+operations using the Microsoft Graph SDK. Built for IAM engineers and 
+consultants who need reliable, auditable, least-privilege automation.
 
 **Scripts available:**
-- `New-EntraUser.ps1` — Provision users with group assignments, forced password reset, and full audit logging
-- `Remove-EntraUser.ps1` — Six-step structured offboarding: revoke sessions → disable → randomize password → remove groups → clear manager → optional deletion
+- `New-EntraUser.ps1` — Interactive user provisioning with loop support, 
+  group assignments, forced password reset, and full audit logging
+- `Remove-EntraUser.ps1` — Six-step structured offboarding: revoke sessions 
+  → disable → randomize password → remove groups → clear manager → optional deletion
+- `Get-StaleAccounts.ps1` — Stale account detection with CSV export for 
+  access review and remediation workflows
+- `Get-UserAccessReport.ps1` — Full role and group membership reporting 
+  per user — ideal for access reviews and audit requests
+- `Get-ConditionalAccessReport.ps1` — Audit and export all Conditional 
+  Access policies for compliance documentation and gap analysis
+- `Import-EntraUsersFromCsv.ps1` — Bulk user provisioning from CSV — 
+  automates high-volume onboarding workflows at scale
 
 **Coming next:**
-- `Get-StaleAccounts.ps1` — Inactive account detection and reporting
-- `Get-UserAccessReport.ps1` — Full group and role membership export per user
-- `Set-ConditionalAccessReport.ps1` — Export all CA policies to CSV for audits
-
+- `New-EntraGroup.ps1` — Automated group creation with ownership and 
+  membership configuration
+- `Add-EntraGroupMember.ps1` — Bulk and individual group membership 
+  management with audit logging
+- `Get-MFAStatusReport.ps1` — Organization-wide MFA enrollment and 
+  compliance status reporting
+- `Get-PrivilegedRoleReport.ps1` — Privileged role assignment audit 
+  across Entra ID — flags standing access and PIM eligibility gaps
 ---
 
 ### 🤖 AI-Assisted IAM Workflows *(In Development)*
