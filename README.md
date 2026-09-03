@@ -65,10 +65,10 @@ consultants who need reliable, auditable, least-privilege automation.
   Access policies for compliance documentation and gap analysis
 - `Import-EntraUsersFromCsv.ps1` — Bulk user provisioning from CSV — 
   automates high-volume onboarding workflows at scale
+- `New-EntraGroup.ps1` — Security and Microsoft 365 group creation with 
+  static or dynamic membership, owner assignment, and duplicate detection
 
 **Coming next:**
-- `New-EntraGroup.ps1` — Automated group creation with ownership and 
-  membership configuration
 - `Add-EntraGroupMember.ps1` — Bulk and individual group membership 
   management with audit logging
 - `Get-MFAStatusReport.ps1` — Organization-wide MFA enrollment and 
