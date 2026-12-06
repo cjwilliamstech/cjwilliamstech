@@ -39,8 +39,8 @@ AI-Assisted IAM Workflows       ████████████░░░░
 | 🏆 BeyondTrust Password Safe Administrator | BeyondTrust | ✅ Active |
 | 🏆 SC-900: Security, Compliance & Identity Fundamentals | Microsoft | ✅ Earned Apr 2024 |
 | 📚 SC-300: Microsoft Identity & Access Administrator | Microsoft | 🔄 In Progress |
-| 📋 AZ-500: Azure Security Engineer Associate | Microsoft | 🎯 Planned Q4 2026 |
-| 📋 Okta Certified Professional | Okta | 🎯 Planned Q3 2026 |
+| 📋 SC-500: Cloud and AI Security Engineer Associate| Microsoft | 🎯 Planned 2027 |
+| 📋 Okta Certified Professional | Okta | 🎯 Planned 2027 |
 
 ---
 
