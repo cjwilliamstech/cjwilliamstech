@@ -1,5 +1,5 @@
 # CJ. Williams
-### Identity & Access Management Engineer | AI-Assisted IAM Automation | Zero Trust Architect
+### Identity & Access Management Engineer | AI-Assisted IAM Automation | Zero Trust
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-cjwilliamstech-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/cjwilliamstech)
 [![Website](https://img.shields.io/badge/Website-cjwilliamstech.com-0a0e17?style=flat&logo=google-chrome&logoColor=white)](http://cjwilliamstech.com)
